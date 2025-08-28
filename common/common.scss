@@ -1,0 +1,13 @@
+.header-google-link-btn {
+  .d-icon {
+    color: var(--primary-medium);
+  }
+  
+  &:hover .d-icon {
+    color: var(--primary);
+  }
+  
+  &:hover {
+    background-color: var(--primary-very-low);
+  }
+}
